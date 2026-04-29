@@ -1,0 +1,7 @@
+google-generativeai
+streamlit
+sentence-transformers
+scikit-learn
+numpy
+tiktoken
+python-dotenv
